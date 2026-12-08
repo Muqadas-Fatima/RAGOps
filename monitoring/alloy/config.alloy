@@ -1,0 +1,30 @@
+
+discovery.docker "ragops" {
+  host = "unix:///var/run/docker.sock"
+}
+
+discovery.relabel "ragops_logs" {
+  targets = []
+
+  rule {
+    source_labels = ["__meta_docker_container_name"]
+    regex         = "/(.*)"
+    target_label  = "container"
+  }
+}
+
+loki.source.docker "ragops" {
+  host          = "unix:///var/run/docker.sock"
+  targets       = discovery.docker.ragops.targets
+  relabel_rules = discovery.relabel.ragops_logs.rules
+  labels        = {
+    project = "RAGOps",
+  }
+  forward_to = [loki.write.ragops.receiver]
+}
+
+loki.write "ragops" {
+  endpoint {
+    url = "http://loki:3100/loki/api/v1/push"
+  }
+}
