@@ -1,4 +1,4 @@
-
+import os
 import uuid
 from pathlib import Path
 
@@ -18,7 +18,10 @@ PDF_DIR = BASE_DIR / "data" / "policies"
 
 COLLECTION = "insurance_policies"
 
-QDRANT_URL = "http://localhost:6333"
+QDRANT_URL = os.getenv(
+    "QDRANT_URL",
+    "http://localhost:6333"
+)
 
 MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 

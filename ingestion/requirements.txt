@@ -1,0 +1,4 @@
+pypdf
+sentence-transformers
+langchain-text-splitters
+qdrant-client

@@ -1,0 +1,42 @@
+
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    ports:
+      - "6333:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+  retrieval:
+    build:
+      context: .
+      dockerfile: retrieval/Dockerfile
+    environment:
+      QDRANT_URL: http://qdrant:6333
+    depends_on:
+      - qdrant
+
+  generation:
+    build:
+      context: .
+      dockerfile: generation/Dockerfile
+    env_file:
+      - .env
+
+ 
+  api-gateway:
+    build:
+      context: .
+      dockerfile: api_gateway/Dockerfile
+    environment:
+      RETRIEVAL_URL: http://retrieval:8002/retrieve
+      GENERATION_URL: http://generation:8003/generate
+    ports:
+      - "8000:8000"
+    depends_on:
+      - retrieval
+      - generation
+
+
+volumes:
+  qdrant_data:
