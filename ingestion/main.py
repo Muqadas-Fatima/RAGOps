@@ -1,3 +1,4 @@
+
 import os
 import uuid
 from pathlib import Path
@@ -13,10 +14,21 @@ from qdrant_client import QdrantClient, models
 # ==========================================
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-
 PDF_DIR = BASE_DIR / "data" / "policies"
 
-COLLECTION = "insurance_policies"
+COLLECTION = os.getenv(
+    "QDRANT_COLLECTION",
+    "insurance_policies"
+)
+
+CHUNK_SIZE = int(os.getenv("CHUNK_SIZE", 512))
+CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", 51))
+
+if CHUNK_SIZE <= 0:
+    raise ValueError("CHUNK_SIZE must be greater than zero")
+
+if CHUNK_OVERLAP < 0 or CHUNK_OVERLAP >= CHUNK_SIZE:
+    raise ValueError("CHUNK_OVERLAP must be non-negative and smaller than CHUNK_SIZE")
 
 QDRANT_URL = os.getenv(
     "QDRANT_URL",
@@ -24,7 +36,6 @@ QDRANT_URL = os.getenv(
 )
 
 MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
-
 VECTOR_SIZE = 384
 
 
@@ -48,7 +59,10 @@ print("Embedding model loaded successfully.")
 
 print("\nConnecting to Qdrant...")
 
-client = QdrantClient(url=QDRANT_URL)
+client = QdrantClient(
+    url=QDRANT_URL,
+    timeout=120
+)
 
 print("Connected to Qdrant successfully.")
 
@@ -79,9 +93,13 @@ else:
 # ==========================================
 
 splitter = RecursiveCharacterTextSplitter(
-    chunk_size=1500,
-    chunk_overlap=150
+    chunk_size=CHUNK_SIZE,
+    chunk_overlap=CHUNK_OVERLAP
 )
+
+print(f"Chunk size: {CHUNK_SIZE}")
+print(f"Chunk overlap: {CHUNK_OVERLAP}")
+print(f"Collection: {COLLECTION}")
 
 
 # ==========================================
@@ -152,8 +170,17 @@ for pdf_path in pdf_files:
             # 8. GENERATE EMBEDDINGS
             # ==================================
 
+            if not all(
+                isinstance(chunk, str) and chunk.strip()
+                for chunk in chunks
+            ):
+                print(
+                    f"Invalid chunks found on page {page_number}"
+                )
+                continue
+
             embeddings = model.encode(
-                chunks,
+                [str(chunk) for chunk in chunks],
                 convert_to_numpy=True,
                 show_progress_bar=False
             )
@@ -201,7 +228,6 @@ print("\nStoring vectors in Qdrant...")
 
 if points:
 
-    # Upload in batches
     BATCH_SIZE = 100
 
     for i in range(0, len(points), BATCH_SIZE):
