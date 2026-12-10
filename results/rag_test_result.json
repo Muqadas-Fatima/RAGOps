@@ -1,0 +1,17 @@
+{
+    "question":  "What does the insurance policy cover?",
+    "answer":  "**Coverage Summary (as described in the sample policy)**  \n\n- **What is covered:**  \n  - The plan pays for *eligible covered expenses* incurred by members who meet the eligibility requirements (enrollment, age limits, premium paid).‚?ØThe member is responsible for **10‚?Ø% of those expenses after any deductible** is met, and any amount that exceeds the **annual limit** is also the member‚??s responsibility.‚?Ø(See *sample_policy.pdf*, page‚?Ø1, ‚??Basic Coverage‚?ù).  \n\n- **What is explicitly excluded:**  \n  - Cosmetic procedures that are not medically necessary.  \n  - Routine dental treatment.  \n  - Routine vision examinations.  \n  - Experimental treatments.  \n  - Injuries arising from intentional self‚??harm.  \n  - Any treatment that the policy states is not covered (the sentence is cut off in the excerpt).‚?Ø(See *sample_policy.pdf*, page‚?Ø1, ‚??Exclusions‚?ù).  \n\n- **Other important notes:**  \n  - The sample does **not** provide details on outpatient coverage, maternity benefits, overseas treatment, or other waiting‚??period categories.‚?Ø(See *sample_policy.pdf*, page‚?Ø2, ‚??Questions Not Answered by This Sample‚?ù).  \n  - Inpatient treatment is covered only when an **emergency exception** is approved in writing by the plan administrator.‚?Ø(See *sample_policy.pdf*, page‚?Ø2).  \n\n**In plain language:**  \nThe policy is meant to help pay for medical services that are considered ‚??eligible‚?ù under the plan, but you will still pay a 10‚?Ø% co‚??pay after any deductible and any costs that go beyond the yearly limit. It does **not** cover things like elective cosmetic surgery, regular dental or eye check‚??ups, experimental procedures, or injuries you cause to yourself on purpose. Because this is a sample document, many common areas of coverage (e.g., outpatient visits, maternity care, care abroad) are not described.  \n\nIf you need details about a specific type of service that isn‚??t mentioned here, the policy does not contain enough information to answer that question.",
+    "sources":  [
+                    {
+                        "document":  "sample_policy.pdf",
+                        "page":  1
+                    },
+                    {
+                        "document":  "sample_policy.pdf",
+                        "page":  2
+                    }
+                ],
+    "retrieved_chunks":  5,
+    "top_k":  5,
+    "latency_seconds":  5.336
+}
