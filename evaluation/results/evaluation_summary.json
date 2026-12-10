@@ -1,0 +1,9 @@
+{
+  "total_questions": 50,
+  "successful": 50,
+  "failed": 0,
+  "success_rate_percent": 100.0,
+  "average_latency_seconds": 4.996,
+  "average_fact_phrase_coverage": 0.5,
+  "evaluation_note": "Fact phrase coverage is a simple exact-phrase matching proxy, not a full semantic correctness or faithfulness metric."
+}

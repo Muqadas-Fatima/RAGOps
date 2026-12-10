@@ -1,0 +1,527 @@
+﻿[
+    {
+        "id":  "Q1",
+        "question":  "What does the policy cover?",
+        "reference_answer":  "The policy covers medically necessary inpatient hospital services, standard nursing, prescribed medicines during admission, and medically necessary diagnostic tests.",
+        "expected_facts":  [
+                               "medically necessary inpatient hospital services",
+                               "standard nursing",
+                               "prescribed medicines",
+                               "diagnostic tests"
+                           ]
+    },
+    {
+        "id":  "Q2",
+        "question":  "Explain the basic health coverage.",
+        "reference_answer":  "The policy covers medically necessary inpatient hospital services, standard nursing, prescribed medicines during admission, and medically necessary diagnostic tests.",
+        "expected_facts":  [
+                               "medically necessary inpatient hospital services",
+                               "standard nursing",
+                               "prescribed medicines",
+                               "diagnostic tests"
+                           ]
+    },
+    {
+        "id":  "Q3",
+        "question":  "Which hospital services are covered?",
+        "reference_answer":  "The policy covers medically necessary inpatient hospital services, standard nursing, prescribed medicines during admission, and medically necessary diagnostic tests.",
+        "expected_facts":  [
+                               "medically necessary inpatient hospital services",
+                               "standard nursing",
+                               "prescribed medicines",
+                               "diagnostic tests"
+                           ]
+    },
+    {
+        "id":  "Q4",
+        "question":  "Are prescribed medicines covered during admission?",
+        "reference_answer":  "The policy covers medically necessary inpatient hospital services, standard nursing, prescribed medicines during admission, and medically necessary diagnostic tests.",
+        "expected_facts":  [
+                               "medically necessary inpatient hospital services",
+                               "standard nursing",
+                               "prescribed medicines",
+                               "diagnostic tests"
+                           ]
+    },
+    {
+        "id":  "Q5",
+        "question":  "Does the policy cover diagnostic tests during admission?",
+        "reference_answer":  "The policy covers medically necessary inpatient hospital services, standard nursing, prescribed medicines during admission, and medically necessary diagnostic tests.",
+        "expected_facts":  [
+                               "medically necessary inpatient hospital services",
+                               "standard nursing",
+                               "prescribed medicines",
+                               "diagnostic tests"
+                           ]
+    },
+    {
+        "id":  "Q6",
+        "question":  "What is the annual coverage limit?",
+        "reference_answer":  "The maximum annual limit is PKR 500,000 per member per policy year.",
+        "expected_facts":  [
+                               "PKR 500,000",
+                               "per member",
+                               "policy year"
+                           ]
+    },
+    {
+        "id":  "Q7",
+        "question":  "What is the maximum benefit per member?",
+        "reference_answer":  "The maximum annual limit is PKR 500,000 per member per policy year.",
+        "expected_facts":  [
+                               "PKR 500,000",
+                               "per member",
+                               "policy year"
+                           ]
+    },
+    {
+        "id":  "Q8",
+        "question":  "How much coverage is available per policy year?",
+        "reference_answer":  "The maximum annual limit is PKR 500,000 per member per policy year.",
+        "expected_facts":  [
+                               "PKR 500,000",
+                               "per member",
+                               "policy year"
+                           ]
+    },
+    {
+        "id":  "Q9",
+        "question":  "What is the yearly policy limit?",
+        "reference_answer":  "The maximum annual limit is PKR 500,000 per member per policy year.",
+        "expected_facts":  [
+                               "PKR 500,000",
+                               "per member",
+                               "policy year"
+                           ]
+    },
+    {
+        "id":  "Q10",
+        "question":  "Is there a maximum annual benefit?",
+        "reference_answer":  "The maximum annual limit is PKR 500,000 per member per policy year.",
+        "expected_facts":  [
+                               "PKR 500,000",
+                               "per member",
+                               "policy year"
+                           ]
+    },
+    {
+        "id":  "Q11",
+        "question":  "What percentage does the member pay?",
+        "reference_answer":  "The member is responsible for 10% of eligible covered expenses after the applicable deductible.",
+        "expected_facts":  [
+                               "10%",
+                               "eligible covered expenses",
+                               "applicable deductible"
+                           ]
+    },
+    {
+        "id":  "Q12",
+        "question":  "Explain the member share.",
+        "reference_answer":  "The member is responsible for 10% of eligible covered expenses after the applicable deductible.",
+        "expected_facts":  [
+                               "10%",
+                               "eligible covered expenses",
+                               "applicable deductible"
+                           ]
+    },
+    {
+        "id":  "Q13",
+        "question":  "What is the member\u0027s responsibility for eligible expenses?",
+        "reference_answer":  "The member is responsible for 10% of eligible covered expenses after the applicable deductible.",
+        "expected_facts":  [
+                               "10%",
+                               "eligible covered expenses",
+                               "applicable deductible"
+                           ]
+    },
+    {
+        "id":  "Q14",
+        "question":  "Does the member pay part of covered expenses?",
+        "reference_answer":  "The member is responsible for 10% of eligible covered expenses after the applicable deductible.",
+        "expected_facts":  [
+                               "10%",
+                               "eligible covered expenses",
+                               "applicable deductible"
+                           ]
+    },
+    {
+        "id":  "Q15",
+        "question":  "How much of eligible expenses is paid by the member?",
+        "reference_answer":  "The member is responsible for 10% of eligible covered expenses after the applicable deductible.",
+        "expected_facts":  [
+                               "10%",
+                               "eligible covered expenses",
+                               "applicable deductible"
+                           ]
+    },
+    {
+        "id":  "Q16",
+        "question":  "What treatments are excluded?",
+        "reference_answer":  "Exclusions include non-medically necessary cosmetic procedures, routine dental care, routine vision examinations, and experimental treatment.",
+        "expected_facts":  [
+                               "cosmetic procedures",
+                               "routine dental",
+                               "routine vision",
+                               "experimental treatment"
+                           ]
+    },
+    {
+        "id":  "Q17",
+        "question":  "Are cosmetic procedures covered?",
+        "reference_answer":  "Exclusions include non-medically necessary cosmetic procedures, routine dental care, routine vision examinations, and experimental treatment.",
+        "expected_facts":  [
+                               "cosmetic procedures",
+                               "routine dental",
+                               "routine vision",
+                               "experimental treatment"
+                           ]
+    },
+    {
+        "id":  "Q18",
+        "question":  "Does the policy cover routine dental treatment?",
+        "reference_answer":  "Exclusions include non-medically necessary cosmetic procedures, routine dental care, routine vision examinations, and experimental treatment.",
+        "expected_facts":  [
+                               "cosmetic procedures",
+                               "routine dental",
+                               "routine vision",
+                               "experimental treatment"
+                           ]
+    },
+    {
+        "id":  "Q19",
+        "question":  "Are routine vision examinations included?",
+        "reference_answer":  "Exclusions include non-medically necessary cosmetic procedures, routine dental care, routine vision examinations, and experimental treatment.",
+        "expected_facts":  [
+                               "cosmetic procedures",
+                               "routine dental",
+                               "routine vision",
+                               "experimental treatment"
+                           ]
+    },
+    {
+        "id":  "Q20",
+        "question":  "Is experimental treatment covered?",
+        "reference_answer":  "Exclusions include non-medically necessary cosmetic procedures, routine dental care, routine vision examinations, and experimental treatment.",
+        "expected_facts":  [
+                               "cosmetic procedures",
+                               "routine dental",
+                               "routine vision",
+                               "experimental treatment"
+                           ]
+    },
+    {
+        "id":  "Q21",
+        "question":  "What should a member do in an emergency?",
+        "reference_answer":  "The member should seek immediate care at the nearest appropriate facility and notify the administrator within 48 hours of admission, or as soon as reasonably possible. Notification does not guarantee payment.",
+        "expected_facts":  [
+                               "nearest appropriate facility",
+                               "48 hours",
+                               "does not guarantee payment"
+                           ]
+    },
+    {
+        "id":  "Q22",
+        "question":  "When must the administrator be notified after emergency admission?",
+        "reference_answer":  "The member should seek immediate care at the nearest appropriate facility and notify the administrator within 48 hours of admission, or as soon as reasonably possible. Notification does not guarantee payment.",
+        "expected_facts":  [
+                               "nearest appropriate facility",
+                               "48 hours",
+                               "does not guarantee payment"
+                           ]
+    },
+    {
+        "id":  "Q23",
+        "question":  "Explain the emergency notification rule.",
+        "reference_answer":  "The member should seek immediate care at the nearest appropriate facility and notify the administrator within 48 hours of admission, or as soon as reasonably possible. Notification does not guarantee payment.",
+        "expected_facts":  [
+                               "nearest appropriate facility",
+                               "48 hours",
+                               "does not guarantee payment"
+                           ]
+    },
+    {
+        "id":  "Q24",
+        "question":  "Does emergency notification guarantee payment?",
+        "reference_answer":  "The member should seek immediate care at the nearest appropriate facility and notify the administrator within 48 hours of admission, or as soon as reasonably possible. Notification does not guarantee payment.",
+        "expected_facts":  [
+                               "nearest appropriate facility",
+                               "48 hours",
+                               "does not guarantee payment"
+                           ]
+    },
+    {
+        "id":  "Q25",
+        "question":  "Where should a member seek emergency care?",
+        "reference_answer":  "The member should seek immediate care at the nearest appropriate facility and notify the administrator within 48 hours of admission, or as soon as reasonably possible. Notification does not guarantee payment.",
+        "expected_facts":  [
+                               "nearest appropriate facility",
+                               "48 hours",
+                               "does not guarantee payment"
+                           ]
+    },
+    {
+        "id":  "Q26",
+        "question":  "What documents are required for a claim?",
+        "reference_answer":  "Required documents include a completed claim form, itemized hospital bill, original payment receipts, discharge summary, physician notes, and relevant diagnostic reports.",
+        "expected_facts":  [
+                               "completed claim form",
+                               "itemized hospital bill",
+                               "original payment receipts",
+                               "discharge summary",
+                               "physician"
+                           ]
+    },
+    {
+        "id":  "Q27",
+        "question":  "Which documents should be submitted with a claim?",
+        "reference_answer":  "Required documents include a completed claim form, itemized hospital bill, original payment receipts, discharge summary, physician notes, and relevant diagnostic reports.",
+        "expected_facts":  [
+                               "completed claim form",
+                               "itemized hospital bill",
+                               "original payment receipts",
+                               "discharge summary",
+                               "physician"
+                           ]
+    },
+    {
+        "id":  "Q28",
+        "question":  "Is a discharge summary required?",
+        "reference_answer":  "Required documents include a completed claim form, itemized hospital bill, original payment receipts, discharge summary, physician notes, and relevant diagnostic reports.",
+        "expected_facts":  [
+                               "completed claim form",
+                               "itemized hospital bill",
+                               "original payment receipts",
+                               "discharge summary",
+                               "physician"
+                           ]
+    },
+    {
+        "id":  "Q29",
+        "question":  "Are original payment receipts needed?",
+        "reference_answer":  "Required documents include a completed claim form, itemized hospital bill, original payment receipts, discharge summary, physician notes, and relevant diagnostic reports.",
+        "expected_facts":  [
+                               "completed claim form",
+                               "itemized hospital bill",
+                               "original payment receipts",
+                               "discharge summary",
+                               "physician"
+                           ]
+    },
+    {
+        "id":  "Q30",
+        "question":  "Are diagnostic reports required for claims?",
+        "reference_answer":  "Required documents include a completed claim form, itemized hospital bill, original payment receipts, discharge summary, physician notes, and relevant diagnostic reports.",
+        "expected_facts":  [
+                               "completed claim form",
+                               "itemized hospital bill",
+                               "original payment receipts",
+                               "discharge summary",
+                               "physician"
+                           ]
+    },
+    {
+        "id":  "Q31",
+        "question":  "What is the claim submission deadline?",
+        "reference_answer":  "Claims should be submitted within 30 calendar days after discharge. Late submissions may be reviewed with a reasonable explanation, but approval is not guaranteed.",
+        "expected_facts":  [
+                               "30 calendar days",
+                               "after discharge",
+                               "reasonable explanation"
+                           ]
+    },
+    {
+        "id":  "Q32",
+        "question":  "How many days after discharge can a claim be submitted?",
+        "reference_answer":  "Claims should be submitted within 30 calendar days after discharge. Late submissions may be reviewed with a reasonable explanation, but approval is not guaranteed.",
+        "expected_facts":  [
+                               "30 calendar days",
+                               "after discharge",
+                               "reasonable explanation"
+                           ]
+    },
+    {
+        "id":  "Q33",
+        "question":  "When should claim documents be submitted?",
+        "reference_answer":  "Claims should be submitted within 30 calendar days after discharge. Late submissions may be reviewed with a reasonable explanation, but approval is not guaranteed.",
+        "expected_facts":  [
+                               "30 calendar days",
+                               "after discharge",
+                               "reasonable explanation"
+                           ]
+    },
+    {
+        "id":  "Q34",
+        "question":  "Can late claims be reviewed?",
+        "reference_answer":  "Claims should be submitted within 30 calendar days after discharge. Late submissions may be reviewed with a reasonable explanation, but approval is not guaranteed.",
+        "expected_facts":  [
+                               "30 calendar days",
+                               "after discharge",
+                               "reasonable explanation"
+                           ]
+    },
+    {
+        "id":  "Q35",
+        "question":  "What happens if a claim is submitted late?",
+        "reference_answer":  "Claims should be submitted within 30 calendar days after discharge. Late submissions may be reviewed with a reasonable explanation, but approval is not guaranteed.",
+        "expected_facts":  [
+                               "30 calendar days",
+                               "after discharge",
+                               "reasonable explanation"
+                           ]
+    },
+    {
+        "id":  "Q36",
+        "question":  "Is pre-authorization required for planned inpatient admission?",
+        "reference_answer":  "Planned inpatient admissions require authorization before admission. The hospital provides the treatment plan, estimated cost, diagnosis, and relevant medical records. Approval is limited to the specified services and period.",
+        "expected_facts":  [
+                               "before admission",
+                               "treatment plan",
+                               "estimated cost",
+                               "diagnosis",
+                               "specified services"
+                           ]
+    },
+    {
+        "id":  "Q37",
+        "question":  "When must planned admission be authorized?",
+        "reference_answer":  "Planned inpatient admissions require authorization before admission. The hospital provides the treatment plan, estimated cost, diagnosis, and relevant medical records. Approval is limited to the specified services and period.",
+        "expected_facts":  [
+                               "before admission",
+                               "treatment plan",
+                               "estimated cost",
+                               "diagnosis",
+                               "specified services"
+                           ]
+    },
+    {
+        "id":  "Q38",
+        "question":  "What information is needed for pre-authorization?",
+        "reference_answer":  "Planned inpatient admissions require authorization before admission. The hospital provides the treatment plan, estimated cost, diagnosis, and relevant medical records. Approval is limited to the specified services and period.",
+        "expected_facts":  [
+                               "before admission",
+                               "treatment plan",
+                               "estimated cost",
+                               "diagnosis",
+                               "specified services"
+                           ]
+    },
+    {
+        "id":  "Q39",
+        "question":  "Who provides the treatment plan for authorization?",
+        "reference_answer":  "Planned inpatient admissions require authorization before admission. The hospital provides the treatment plan, estimated cost, diagnosis, and relevant medical records. Approval is limited to the specified services and period.",
+        "expected_facts":  [
+                               "before admission",
+                               "treatment plan",
+                               "estimated cost",
+                               "diagnosis",
+                               "specified services"
+                           ]
+    },
+    {
+        "id":  "Q40",
+        "question":  "Does authorization cover every possible service?",
+        "reference_answer":  "Planned inpatient admissions require authorization before admission. The hospital provides the treatment plan, estimated cost, diagnosis, and relevant medical records. Approval is limited to the specified services and period.",
+        "expected_facts":  [
+                               "before admission",
+                               "treatment plan",
+                               "estimated cost",
+                               "diagnosis",
+                               "specified services"
+                           ]
+    },
+    {
+        "id":  "Q41",
+        "question":  "What is the waiting period?",
+        "reference_answer":  "The waiting period is 30 days from coverage start. Illness-related inpatient treatment is not covered during this period except for an emergency approved in writing. No other waiting-period categories are defined.",
+        "expected_facts":  [
+                               "30 days",
+                               "coverage start",
+                               "emergency",
+                               "approved in writing"
+                           ]
+    },
+    {
+        "id":  "Q42",
+        "question":  "How long is the waiting period from coverage start?",
+        "reference_answer":  "The waiting period is 30 days from coverage start. Illness-related inpatient treatment is not covered during this period except for an emergency approved in writing. No other waiting-period categories are defined.",
+        "expected_facts":  [
+                               "30 days",
+                               "coverage start",
+                               "emergency",
+                               "approved in writing"
+                           ]
+    },
+    {
+        "id":  "Q43",
+        "question":  "Are illnesses covered during the waiting period?",
+        "reference_answer":  "The waiting period is 30 days from coverage start. Illness-related inpatient treatment is not covered during this period except for an emergency approved in writing. No other waiting-period categories are defined.",
+        "expected_facts":  [
+                               "30 days",
+                               "coverage start",
+                               "emergency",
+                               "approved in writing"
+                           ]
+    },
+    {
+        "id":  "Q44",
+        "question":  "Is there an emergency exception to the waiting period?",
+        "reference_answer":  "The waiting period is 30 days from coverage start. Illness-related inpatient treatment is not covered during this period except for an emergency approved in writing. No other waiting-period categories are defined.",
+        "expected_facts":  [
+                               "30 days",
+                               "coverage start",
+                               "emergency",
+                               "approved in writing"
+                           ]
+    },
+    {
+        "id":  "Q45",
+        "question":  "Does the policy define other waiting period categories?",
+        "reference_answer":  "The waiting period is 30 days from coverage start. Illness-related inpatient treatment is not covered during this period except for an emergency approved in writing. No other waiting-period categories are defined.",
+        "expected_facts":  [
+                               "30 days",
+                               "coverage start",
+                               "emergency",
+                               "approved in writing"
+                           ]
+    },
+    {
+        "id":  "Q46",
+        "question":  "Does the policy cover outpatient treatment?",
+        "reference_answer":  "These details are not specified in the illustrative sample policy.",
+        "expected_facts":  [
+                               "not specified"
+                           ]
+    },
+    {
+        "id":  "Q47",
+        "question":  "Are maternity benefits specified?",
+        "reference_answer":  "These details are not specified in the illustrative sample policy.",
+        "expected_facts":  [
+                               "not specified"
+                           ]
+    },
+    {
+        "id":  "Q48",
+        "question":  "Can I find the overseas treatment rules?",
+        "reference_answer":  "These details are not specified in the illustrative sample policy.",
+        "expected_facts":  [
+                               "not specified"
+                           ]
+    },
+    {
+        "id":  "Q49",
+        "question":  "Does the policy list network hospitals?",
+        "reference_answer":  "These details are not specified in the illustrative sample policy.",
+        "expected_facts":  [
+                               "not specified"
+                           ]
+    },
+    {
+        "id":  "Q50",
+        "question":  "What is the exact deductible amount?",
+        "reference_answer":  "These details are not specified in the illustrative sample policy.",
+        "expected_facts":  [
+                               "not specified"
+                           ]
+    }
+]

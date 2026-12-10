@@ -1,0 +1,1460 @@
+[
+  {
+    "id": "Q1",
+    "question": "What does the policy cover?",
+    "reference_answer": "The policy covers medically necessary inpatient hospital services, standard nursing, prescribed medicines during admission, and medically necessary diagnostic tests.",
+    "generated_answer": "**What the policy covers (based on the sample document)**  \n\n| Section | What the policy says | How it translates in plain language |\n|---------|----------------------|--------------------------------------|\n| **Basic Coverage** (sample_policy.pdf, p. 1) | “Subject to the terms, limits, conditions, and exclusions in this sample, the plan provides eligible members with …” (the sentence is cut off in the excerpt). | The policy is intended to give members a set of health‑care benefits, but the exact services covered are not listed in the portion of the document we have. |\n| **Inpatient treatment** (sample_policy.pdf, p. 2) | “Inpatient treatment during this period, except where the emergency exception is approved in writing by the plan administrator.” | The plan pays for hospital stays (inpatient care) as long as the stay is within the policy period and not an emergency that requires separate written approval. |\n| **Eligibility** (sample_policy.pdf, p. 2) | Members must be enrolled, recorded on the membership schedule, within the age limits, and have paid the required premium. | Only people who are properly enrolled and have paid their premiums are covered. |\n| **Exclusions** (sample_policy.pdf, p. 1) | The sample does **not** cover: <ul><li>Cosmetic procedures that are not medically necessary</li><li>Routine dental treatment</li><li>Routine vision examinations</li><li>Experimental treatment</li><li>Injuries arising from intentional self‑harm</li><li>Treatment for which the … (text cuts off)</li></ul> | These specific services are expressly left out of coverage. If you need any of these, you would have to pay out‑of‑pocket. |\n| **What is *not* described** (sample_policy.pdf, p. 2) | “This fictional document does not specify outpatient coverage, maternity benefits, overseas treatment, a detailed …” | The policy does not say whether it covers doctor visits that don’t require a hospital stay, pregnancy‑related care, care received abroad, or other detailed benefits. Because the sample omits this information, we cannot confirm coverage for those items. |\n\n### Bottom line\n- **Covered (as far as we can see):** Inpatient (hospital) treatment during the policy period, subject to the plan’s terms and any required written emergency exception.\n- **Not covered (explicit exclusions):** Cosmetic procedures (unless medically necessary), routine dental and vision care, experimental treatments, self‑inflicted injuries, and other treatments that fall under the cut‑off part of the exclusion list.\n- **Unclear / Not mentioned:** Outpatient doctor visits, maternity care, overseas treatment, and many other common health‑care services are not described in the excerpts you provided, so we cannot say whether they are covered.\n\n**Note:** Because the “Basic Coverage” paragraph is incomplete and the sample explicitly says it does not specify several major benefit areas, the policy’s full scope of coverage cannot be determined from the provided excerpts. If you need confirmation about a specific service (e.g., a doctor’s office visit or prescription drugs), the policy documents you have do not contain enough information to answer that question.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 2.515,
+    "expected_facts": [
+      "medically necessary inpatient hospital services",
+      "standard nursing",
+      "prescribed medicines",
+      "diagnostic tests"
+    ],
+    "matched_facts": [],
+    "fact_coverage": 0.0,
+    "status": "success"
+  },
+  {
+    "id": "Q2",
+    "question": "Explain the basic health coverage.",
+    "reference_answer": "The policy covers medically necessary inpatient hospital services, standard nursing, prescribed medicines during admission, and medically necessary diagnostic tests.",
+    "generated_answer": "**Basic Health Coverage (sample_policy.pdf, page 1)**  \n\nThe policy’s basic coverage is limited to **medically‑necessary inpatient hospital services** for members who meet the eligibility requirements. In simple terms, this means that when a covered person is admitted to a hospital for a condition that a doctor deems necessary, the plan will pay for the following items, **subject to the plan’s overall terms, limits, conditions, and exclusions**:\n\n| Covered Item | What the plan pays for |\n|--------------|------------------------|\n| **Room charges** | Up to **PKR 12,000 per day** for the hospital room |\n| **Standard nursing services** | The routine care provided by nurses during the stay |\n| **Prescribed medicines administered during admission** | Drugs given to the patient while they are in the hospital |\n| **Medically‑necessary diagnostic tests** | Tests (e.g., lab work, imaging) that are required as part of the admitted treatment |\n\n**Key points to keep in mind**\n\n- The coverage applies only to **inpatient** (overnight) care, not outpatient or ambulatory services.  \n- All benefits are **subject to the plan’s overall annual limit of PKR 500,000 per member per policy year** (see the “Annual Limit and Member Share” section on page 2).  \n- The member may have to share costs (e.g., a co‑payment or deductible), but the exact share is not detailed in the excerpt provided.  \n\nBecause this is an illustrative sample, the document also notes that the coverage is **illustrative only and not a real insurance contract**. Any real policy would include additional details such as exclusions, waiting periods, and pre‑authorization requirements, which are mentioned elsewhere in the document.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 1.626,
+    "expected_facts": [
+      "medically necessary inpatient hospital services",
+      "standard nursing",
+      "prescribed medicines",
+      "diagnostic tests"
+    ],
+    "matched_facts": [
+      "standard nursing",
+      "prescribed medicines",
+      "diagnostic tests"
+    ],
+    "fact_coverage": 0.75,
+    "status": "success"
+  },
+  {
+    "id": "Q3",
+    "question": "Which hospital services are covered?",
+    "reference_answer": "The policy covers medically necessary inpatient hospital services, standard nursing, prescribed medicines during admission, and medically necessary diagnostic tests.",
+    "generated_answer": "**Covered hospital services (as described in the policy)**  \n\n- **Type of care:** Medically‑necessary **in‑patient** hospital services only (the policy does not mention coverage for outpatient or ambulatory services).  \n- **Specific services listed:** According to *sample_policy.pdf* page 1, the following inpatient services are covered:  \n  1. **Room charges** – up to **PKR 12,000 per day**.  \n  2. **Standard nursing services**.  \n  3. **Prescribed medicines** that are administered **during the admission**.  \n  4. **Medically‑necessary diagnostic tests** performed **during the covered admission**.  \n\n**Conditions that apply**  \n\n- **Pre‑authorization:** Planned inpatient admissions must be pre‑authorized (see *sample_policy.pdf* page 2, section 6). The hospital must submit the treatment plan, estimated cost, diagnosis and relevant records, and the approval is limited to the services and time period stated in that authorization.  \n- **Waiting period:** A 30‑day general waiting period applies from the coverage start date; no benefit is payable for inpatient treatment during this period unless an emergency exception is approved in writing (see *sample_policy.pdf* page 2, section 7).  \n\n**What is not covered**  \n\n- The policy excerpt does not mention coverage for **out‑patient services, elective procedures without pre‑authorization, or services beyond the listed items**.  \n\n**Summary**  \nThe policy covers medically necessary inpatient hospital services such as room charges (up to PKR 12,000/day), standard nursing, medicines given during the stay, and required diagnostic tests, provided the admission is pre‑authorized and occurs after the 30‑day waiting period.  \n\n*Sources: sample_policy.pdf, page 1 (coverage details) and page 2 (pre‑authorization and waiting period).*",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 1.779,
+    "expected_facts": [
+      "medically necessary inpatient hospital services",
+      "standard nursing",
+      "prescribed medicines",
+      "diagnostic tests"
+    ],
+    "matched_facts": [
+      "medically necessary inpatient hospital services",
+      "standard nursing",
+      "prescribed medicines",
+      "diagnostic tests"
+    ],
+    "fact_coverage": 1.0,
+    "status": "success"
+  },
+  {
+    "id": "Q4",
+    "question": "Are prescribed medicines covered during admission?",
+    "reference_answer": "The policy covers medically necessary inpatient hospital services, standard nursing, prescribed medicines during admission, and medically necessary diagnostic tests.",
+    "generated_answer": "Yes. The policy states that **prescribed medicines administered during an inpatient admission are an eligible covered service**【sample_policy.pdf, page 1】.  \n\n**What this means in plain language**  \n- When you are admitted to the hospital for a medically‑necessary stay, any medicines the doctors prescribe and give to you while you are in the hospital are covered by the plan.  \n- The coverage is subject to the plan’s overall limits and cost‑sharing:  \n\n  * The annual benefit limit is PKR 500,000 per member per policy year【sample_policy.pdf, page 1】.  \n  * After any deductible, the member pays 10 % of eligible expenses (the “member share”)【sample_policy.pdf, page 1】.  \n\n- For planned (non‑emergency) admissions, the hospital must obtain pre‑authorization before admission, and the approval will specify which services and for how long they are covered【sample_policy.pdf, page 2】.  \n\nSo, as long as the medicines are prescribed during a covered inpatient stay and the admission meets the pre‑authorization and other eligibility requirements, they are covered under this policy.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 1.529,
+    "expected_facts": [
+      "medically necessary inpatient hospital services",
+      "standard nursing",
+      "prescribed medicines",
+      "diagnostic tests"
+    ],
+    "matched_facts": [
+      "prescribed medicines"
+    ],
+    "fact_coverage": 0.25,
+    "status": "success"
+  },
+  {
+    "id": "Q5",
+    "question": "Does the policy cover diagnostic tests during admission?",
+    "reference_answer": "The policy covers medically necessary inpatient hospital services, standard nursing, prescribed medicines during admission, and medically necessary diagnostic tests.",
+    "generated_answer": "Yes. The policy states that **medically necessary diagnostic tests performed during a covered inpatient admission are included in the benefits**.\n\n- **Document:** *sample_policy.pdf*  \n- **Page:** 1  \n\nThe relevant wording reads: “Eligible inpatient services include … medically necessary diagnostic tests during the covered admission.” This means that as long as the tests are deemed medically necessary and the admission is covered, the costs are payable under the plan (subject to the overall annual limit of PKR 500,000 per member). No additional exclusions for these tests are mentioned in the provided excerpts.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 0.806,
+    "expected_facts": [
+      "medically necessary inpatient hospital services",
+      "standard nursing",
+      "prescribed medicines",
+      "diagnostic tests"
+    ],
+    "matched_facts": [
+      "diagnostic tests"
+    ],
+    "fact_coverage": 0.25,
+    "status": "success"
+  },
+  {
+    "id": "Q6",
+    "question": "What is the annual coverage limit?",
+    "reference_answer": "The maximum annual limit is PKR 500,000 per member per policy year.",
+    "generated_answer": "The policy states that the **annual coverage limit** (the maximum benefit payable) is **PKR 500,000 per member for each policy year**.\n\n- **Document:** *sample_policy.pdf*  \n- **Page:** 1  \n\nThis limit means that, for any given year, the insurer will pay up to PKR 500,000 toward eligible covered expenses for each member. Any costs above that amount would be the member’s responsibility. (Note: this is an illustrative sample and not a real insurance contract.)",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 1.16,
+    "expected_facts": [
+      "PKR 500,000",
+      "per member",
+      "policy year"
+    ],
+    "matched_facts": [
+      "per member",
+      "policy year"
+    ],
+    "fact_coverage": 0.667,
+    "status": "success"
+  },
+  {
+    "id": "Q7",
+    "question": "What is the maximum benefit per member?",
+    "reference_answer": "The maximum annual limit is PKR 500,000 per member per policy year.",
+    "generated_answer": "The policy states that the **maximum benefit payable is PKR 500,000 per member per policy year**【sample_policy.pdf, page 1】.  \n\nAny expenses that exceed this annual limit would be the member’s responsibility.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 0.674,
+    "expected_facts": [
+      "PKR 500,000",
+      "per member",
+      "policy year"
+    ],
+    "matched_facts": [
+      "per member",
+      "policy year"
+    ],
+    "fact_coverage": 0.667,
+    "status": "success"
+  },
+  {
+    "id": "Q8",
+    "question": "How much coverage is available per policy year?",
+    "reference_answer": "The maximum annual limit is PKR 500,000 per member per policy year.",
+    "generated_answer": "The policy states that the **maximum benefit payable is PKR 500,000 per member for each policy year**【sample_policy.pdf, page 1】.  \n\nIn simple terms, this is the total amount the plan can pay for covered services for a member during one year. Any expenses above this limit would be the member’s responsibility.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 0.797,
+    "expected_facts": [
+      "PKR 500,000",
+      "per member",
+      "policy year"
+    ],
+    "matched_facts": [
+      "per member",
+      "policy year"
+    ],
+    "fact_coverage": 0.667,
+    "status": "success"
+  },
+  {
+    "id": "Q9",
+    "question": "What is the yearly policy limit?",
+    "reference_answer": "The maximum annual limit is PKR 500,000 per member per policy year.",
+    "generated_answer": "The policy sets an **annual (yearly) limit of PKR 500,000 per member** for the benefit payable in each policy year.\n\n- **Document:** *sample_policy.pdf*  \n- **Page:** 1  \n- **Section:** “2. Annual Limit and Member Share”\n\nIn simple terms, the most the plan will pay for covered expenses for a member in a single year is 500,000 Pakistani rupees. Any costs above that amount would be the member’s responsibility.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 0.928,
+    "expected_facts": [
+      "PKR 500,000",
+      "per member",
+      "policy year"
+    ],
+    "matched_facts": [
+      "per member",
+      "policy year"
+    ],
+    "fact_coverage": 0.667,
+    "status": "success"
+  },
+  {
+    "id": "Q10",
+    "question": "Is there a maximum annual benefit?",
+    "reference_answer": "The maximum annual limit is PKR 500,000 per member per policy year.",
+    "generated_answer": "Yes. The policy sets a **maximum annual benefit of PKR 500,000 per member per policy year**. This limit is stated in **sample_policy.pdf, page 1**. Any expenses that exceed this amount would be the member’s responsibility.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 6.043,
+    "expected_facts": [
+      "PKR 500,000",
+      "per member",
+      "policy year"
+    ],
+    "matched_facts": [
+      "per member",
+      "policy year"
+    ],
+    "fact_coverage": 0.667,
+    "status": "success"
+  },
+  {
+    "id": "Q11",
+    "question": "What percentage does the member pay?",
+    "reference_answer": "The member is responsible for 10% of eligible covered expenses after the applicable deductible.",
+    "generated_answer": "The policy states that the member is **responsible for 10 percent of eligible covered expenses after any applicable deductible**【sample_policy.pdf, page 1】.  \n\nIn simple terms, after you have met any deductible, you will pay 10 % of the costs that are covered by the plan, and the insurer will pay the remaining 90 %.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 4.971,
+    "expected_facts": [
+      "10%",
+      "eligible covered expenses",
+      "applicable deductible"
+    ],
+    "matched_facts": [
+      "eligible covered expenses",
+      "applicable deductible"
+    ],
+    "fact_coverage": 0.667,
+    "status": "success"
+  },
+  {
+    "id": "Q12",
+    "question": "Explain the member share.",
+    "reference_answer": "The member is responsible for 10% of eligible covered expenses after the applicable deductible.",
+    "generated_answer": "**Member share** is the portion of the health‑care costs that the member must pay out‑of‑pocket, after the plan’s deductible has been satisfied.\n\n- **Percentage of costs:** According to *sample_policy.pdf* (page 1), the member is **responsible for 10 % of eligible covered expenses** once any applicable deductible has been met.  \n- **Annual limit:** The same document (page 1, “2. Annual Limit and Member Share”) states that the plan’s maximum benefit is **PKR 500,000 per member per policy year**. Any expenses **above that annual limit** are also the member’s responsibility.\n\nIn simple terms, the member share means:\n\n1. After you pay the deductible, you pay **10 %** of the remaining covered charges.  \n2. If the total covered charges in a year exceed **PKR 500,000**, you must pay the excess amount yourself.\n\nNo other details about the member share (such as caps, exceptions, or variations for different services) are provided in the excerpts you shared.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 2.649,
+    "expected_facts": [
+      "10%",
+      "eligible covered expenses",
+      "applicable deductible"
+    ],
+    "matched_facts": [
+      "eligible covered expenses",
+      "applicable deductible"
+    ],
+    "fact_coverage": 0.667,
+    "status": "success"
+  },
+  {
+    "id": "Q13",
+    "question": "What is the member's responsibility for eligible expenses?",
+    "reference_answer": "The member is responsible for 10% of eligible covered expenses after the applicable deductible.",
+    "generated_answer": "The policy states that the member must pay **10 % of eligible covered expenses after any deductible is met**, and the member is also responsible for **any amounts that exceed the annual benefit limit**.\n\n- **Document:** *sample_policy.pdf*  \n- **Page:** 1  \n\n**Explanation in plain language**  \n- **Deductible:** The amount you pay first before the insurance starts covering costs.  \n- **10 % member share (coinsurance):** After the deductible, you still owe 10 % of the covered charges; the insurer pays the remaining 90 %.  \n- **Annual limit:** The policy caps the insurer’s total payment at PKR 500,000 per year. Any costs above that cap are your responsibility.  \n\nSo, for any eligible expense, you first satisfy the deductible, then you pay 10 % of the remaining covered amount, and you also cover any costs that go beyond the PKR 500,000 yearly limit.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 9.36,
+    "expected_facts": [
+      "10%",
+      "eligible covered expenses",
+      "applicable deductible"
+    ],
+    "matched_facts": [
+      "eligible covered expenses"
+    ],
+    "fact_coverage": 0.333,
+    "status": "success"
+  },
+  {
+    "id": "Q14",
+    "question": "Does the member pay part of covered expenses?",
+    "reference_answer": "The member is responsible for 10% of eligible covered expenses after the applicable deductible.",
+    "generated_answer": "Yes. The policy states that the member is responsible for a portion of the covered expenses.\n\n- **Member share:** The member pays **10 % of eligible covered expenses** after any applicable deductible is met.  \n- **Additional responsibility:** Any amounts that exceed the annual benefit limit (PKR 500,000 per member per policy year) are also the member’s responsibility.\n\n**Source:** *sample_policy.pdf*, Page 1 – “responsible for 10 percent of eligible covered expenses after any applicable deductible. Amounts above the annual limit are the member's responsibility.”  \n\nIn simple terms, the insurer pays the remaining 90 % of the covered costs (up to the annual limit), while the member pays the 10 % co‑payment and any costs beyond that limit.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 5.292,
+    "expected_facts": [
+      "10%",
+      "eligible covered expenses",
+      "applicable deductible"
+    ],
+    "matched_facts": [
+      "eligible covered expenses",
+      "applicable deductible"
+    ],
+    "fact_coverage": 0.667,
+    "status": "success"
+  },
+  {
+    "id": "Q15",
+    "question": "How much of eligible expenses is paid by the member?",
+    "reference_answer": "The member is responsible for 10% of eligible covered expenses after the applicable deductible.",
+    "generated_answer": "The policy states that the member must pay **10 % of the eligible covered expenses after any applicable deductible**. In addition, any costs that exceed the annual benefit limit are also the member’s responsibility【sample_policy.pdf, p. 1】.  \n\nIn simple terms, once the deductible is met, the insurer covers 90 % of the allowed charges, and the member covers the remaining 10 % (plus any amount over the yearly maximum).",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 10.389,
+    "expected_facts": [
+      "10%",
+      "eligible covered expenses",
+      "applicable deductible"
+    ],
+    "matched_facts": [
+      "eligible covered expenses",
+      "applicable deductible"
+    ],
+    "fact_coverage": 0.667,
+    "status": "success"
+  },
+  {
+    "id": "Q16",
+    "question": "What treatments are excluded?",
+    "reference_answer": "Exclusions include non-medically necessary cosmetic procedures, routine dental care, routine vision examinations, and experimental treatment.",
+    "generated_answer": "The policy’s **Exclusions** section (sample_policy.pdf, page 1) lists the following treatments that are **not covered**:\n\n| Excluded treatment | Simple explanation |\n|--------------------|--------------------|\n| **Cosmetic procedures that are not medically necessary** | Elective surgeries or procedures done only for appearance, not for health reasons, are excluded. |\n| **Routine dental treatment** | Regular dental care such as cleanings, fillings, or check‑ups is not covered. |\n| **Routine vision examinations** | Standard eye‑exam visits (e.g., yearly vision checks) are excluded. |\n| **Experimental treatment** | Any therapy or procedure that is still being tested and not yet accepted as standard medical practice is not covered. |\n| **Injuries arising from intentional self‑harm** | Harm that a person deliberately causes to themselves is excluded. |\n| **Treatment for which the …** *(the sentence is cut off in the document)* | The policy text ends abruptly, so any additional exclusions that might follow are not available in the provided excerpt. |\n\n**Note:** The excerpt ends mid‑sentence, so the policy may contain further exclusions that are not visible here. Based solely on the provided context, the items above are the only treatments explicitly identified as excluded.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 6.452,
+    "expected_facts": [
+      "cosmetic procedures",
+      "routine dental",
+      "routine vision",
+      "experimental treatment"
+    ],
+    "matched_facts": [
+      "cosmetic procedures",
+      "routine dental",
+      "routine vision",
+      "experimental treatment"
+    ],
+    "fact_coverage": 1.0,
+    "status": "success"
+  },
+  {
+    "id": "Q17",
+    "question": "Are cosmetic procedures covered?",
+    "reference_answer": "Exclusions include non-medically necessary cosmetic procedures, routine dental care, routine vision examinations, and experimental treatment.",
+    "generated_answer": "No. The policy explicitly excludes “cosmetic procedures that are not medically necessary” (sample_policy.pdf, page 1, **Exclusions** section).  \n\nThe document does not state whether medically‑necessary cosmetic procedures are covered, so there is not enough information to determine coverage for those.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 5.563,
+    "expected_facts": [
+      "cosmetic procedures",
+      "routine dental",
+      "routine vision",
+      "experimental treatment"
+    ],
+    "matched_facts": [
+      "cosmetic procedures"
+    ],
+    "fact_coverage": 0.25,
+    "status": "success"
+  },
+  {
+    "id": "Q18",
+    "question": "Does the policy cover routine dental treatment?",
+    "reference_answer": "Exclusions include non-medically necessary cosmetic procedures, routine dental care, routine vision examinations, and experimental treatment.",
+    "generated_answer": "The policy **does not cover routine dental treatment**.\n\n- The “Exclusions” section states that “this sample does not cover … routine dental treatment” (sample_policy.pdf, page 1).  \n- An exclusion means the insurer will not pay for that type of service; the cost is the member’s responsibility.\n\nTherefore, routine dental care is not a benefit under this sample policy.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 4.887,
+    "expected_facts": [
+      "cosmetic procedures",
+      "routine dental",
+      "routine vision",
+      "experimental treatment"
+    ],
+    "matched_facts": [
+      "routine dental"
+    ],
+    "fact_coverage": 0.25,
+    "status": "success"
+  },
+  {
+    "id": "Q19",
+    "question": "Are routine vision examinations included?",
+    "reference_answer": "Exclusions include non-medically necessary cosmetic procedures, routine dental care, routine vision examinations, and experimental treatment.",
+    "generated_answer": "No. The policy expressly excludes routine vision examinations.\n\n- **Document:** *sample_policy.pdf*  \n- **Page:** 1  \n- **Excerpt:** “This sample does not cover … routine vision examinations …” (Exclusions section).\n\n**Explanation:** Because routine vision exams are listed among the items the plan does **not** cover, a member would have to pay for those exams out‑of‑pocket; they are not reimbursed under this insurance.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 2.843,
+    "expected_facts": [
+      "cosmetic procedures",
+      "routine dental",
+      "routine vision",
+      "experimental treatment"
+    ],
+    "matched_facts": [
+      "routine vision"
+    ],
+    "fact_coverage": 0.25,
+    "status": "success"
+  },
+  {
+    "id": "Q20",
+    "question": "Is experimental treatment covered?",
+    "reference_answer": "Exclusions include non-medically necessary cosmetic procedures, routine dental care, routine vision examinations, and experimental treatment.",
+    "generated_answer": "No. The policy explicitly excludes experimental treatment.\n\n- **Document:** *sample_policy.pdf*  \n- **Page:** 1 – under the “Exclusions” section it states: “This sample does **not** cover … experimental treatment …”\n\nIn insurance terms, an **exclusion** is a condition that the policy does not pay for. Because experimental treatments are listed as an exclusion, any costs for such treatments would be the member’s responsibility.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 2.289,
+    "expected_facts": [
+      "cosmetic procedures",
+      "routine dental",
+      "routine vision",
+      "experimental treatment"
+    ],
+    "matched_facts": [
+      "experimental treatment"
+    ],
+    "fact_coverage": 0.25,
+    "status": "success"
+  },
+  {
+    "id": "Q21",
+    "question": "What should a member do in an emergency?",
+    "reference_answer": "The member should seek immediate care at the nearest appropriate facility and notify the administrator within 48 hours of admission, or as soon as reasonably possible. Notification does not guarantee payment.",
+    "generated_answer": "In an emergency the plan requires the member to:\n\n1. **Get care right away** – go to the nearest appropriate medical facility for immediate treatment. *(sample_policy.pdf, p. 1)*  \n\n2. **Notify the plan** – the member (or a representative) must inform the plan administrator **within 48 hours of admission**. If that deadline cannot be met, the member should notify the administrator **as soon as reasonably possible**. *(sample_policy.pdf, p. 1)*  \n\n3. **Know that notification is not a guarantee of payment** – even after notifying the plan, the member’s eligibility and the policy’s limits still apply, and payment is not automatically assured. *(sample_policy.pdf, p. 1)*  \n\nSo, in an emergency: seek immediate treatment at the closest suitable facility, then contact the plan administrator within two days (or as soon as you can if two days isn’t feasible).",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 10.503,
+    "expected_facts": [
+      "nearest appropriate facility",
+      "48 hours",
+      "does not guarantee payment"
+    ],
+    "matched_facts": [],
+    "fact_coverage": 0.0,
+    "status": "success"
+  },
+  {
+    "id": "Q22",
+    "question": "When must the administrator be notified after emergency admission?",
+    "reference_answer": "The member should seek immediate care at the nearest appropriate facility and notify the administrator within 48 hours of admission, or as soon as reasonably possible. Notification does not guarantee payment.",
+    "generated_answer": "The policy states that after an emergency admission the member (or a representative) **must notify the plan administrator within 48 hours of admission**. If notifying within that 48‑hour window is not practicable, the notification should be made **as soon as reasonably possible** thereafter.\n\n- **Source:** *sample_policy.pdf*, Page 1 – “the member or representative must notify the plan administrator within 48 hours of admission, or as soon as reasonably possible when notification within that period is not practicable.”\n\nNote that the policy also says that **emergency notification does not guarantee payment**; the member must still meet eligibility requirements and any applicable policy limits.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 7.427,
+    "expected_facts": [
+      "nearest appropriate facility",
+      "48 hours",
+      "does not guarantee payment"
+    ],
+    "matched_facts": [
+      "48 hours",
+      "does not guarantee payment"
+    ],
+    "fact_coverage": 0.667,
+    "status": "success"
+  },
+  {
+    "id": "Q23",
+    "question": "Explain the emergency notification rule.",
+    "reference_answer": "The member should seek immediate care at the nearest appropriate facility and notify the administrator within 48 hours of admission, or as soon as reasonably possible. Notification does not guarantee payment.",
+    "generated_answer": "**Emergency notification rule (sample_policy.pdf, page 1)**  \n\n- **What the rule says:**  \n  - When a member has a medical emergency, they must go to the nearest appropriate facility right away.  \n  - After being admitted, the member (or a representative) must **notify the plan administrator within 48 hours** of admission. If 48 hours is not realistic, the notification should be made **as soon as reasonably possible**.  \n\n- **Key points to understand:**  \n  - **“Emergency notification does not guarantee payment.”** Even if the member follows the 48‑hour rule, the claim will still be subject to the usual eligibility requirements and the policy’s limits.  \n  - If it is truly impossible to give notice within the 48‑hour window, the policy acknowledges that “notification within that period is not practicable,” but the same condition applies – the claim is still evaluated against eligibility and limits.  \n\n- **Why this matters:**  \n  - Prompt notification helps the plan administrator process the claim quickly and verify that the care qualifies as an emergency under the policy.  \n  - However, meeting the notification deadline alone does not assure that the expense will be paid; the claim must still meet all other coverage criteria.  \n\n**In short:** After an emergency admission, tell the plan administrator within two days (or as soon as you can if two days isn’t feasible). Doing so is required, but it does not automatically mean the insurer will pay the bill; the claim must still satisfy the policy’s eligibility rules and limits.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 8.998,
+    "expected_facts": [
+      "nearest appropriate facility",
+      "48 hours",
+      "does not guarantee payment"
+    ],
+    "matched_facts": [
+      "nearest appropriate facility",
+      "does not guarantee payment"
+    ],
+    "fact_coverage": 0.667,
+    "status": "success"
+  },
+  {
+    "id": "Q24",
+    "question": "Does emergency notification guarantee payment?",
+    "reference_answer": "The member should seek immediate care at the nearest appropriate facility and notify the administrator within 48 hours of admission, or as soon as reasonably possible. Notification does not guarantee payment.",
+    "generated_answer": "No. The policy states that **emergency notification does not guarantee payment**; the member must still meet the eligibility requirements and any applicable policy limits.  \n\n*Source: sample_policy.pdf, page 1.*",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 0.948,
+    "expected_facts": [
+      "nearest appropriate facility",
+      "48 hours",
+      "does not guarantee payment"
+    ],
+    "matched_facts": [
+      "does not guarantee payment"
+    ],
+    "fact_coverage": 0.333,
+    "status": "success"
+  },
+  {
+    "id": "Q25",
+    "question": "Where should a member seek emergency care?",
+    "reference_answer": "The member should seek immediate care at the nearest appropriate facility and notify the administrator within 48 hours of admission, or as soon as reasonably possible. Notification does not guarantee payment.",
+    "generated_answer": "According to the policy, a member who experiences a medical emergency **should go to the nearest appropriate facility** for immediate care. (The guidance is found in *sample_policy.pdf*, page 1 under “Emergency Treatment.”)\n\nThe policy also notes that after receiving emergency care, the member (or a representative) must notify the plan administrator within 48 hours of admission, or as soon as reasonably possible if a 48‑hour notification is not practicable. (The same page also mentions this notification requirement.)",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 10.077,
+    "expected_facts": [
+      "nearest appropriate facility",
+      "48 hours",
+      "does not guarantee payment"
+    ],
+    "matched_facts": [
+      "nearest appropriate facility"
+    ],
+    "fact_coverage": 0.333,
+    "status": "success"
+  },
+  {
+    "id": "Q26",
+    "question": "What documents are required for a claim?",
+    "reference_answer": "Required documents include a completed claim form, itemized hospital bill, original payment receipts, discharge summary, physician notes, and relevant diagnostic reports.",
+    "generated_answer": "The policy specifies that, for a reimbursement claim, the member must provide the following documents:\n\n- A completed claim form  \n- An item‑ized hospital bill  \n- Original payment receipts  \n- The discharge summary  \n- The physician’s notes  \n- Copies of any relevant diagnostic reports  \n\nThese requirements are listed in **sample_policy.pdf, page 2, under “5. Claim Submission.”**  \n\n(If you need to submit the claim, remember it must be filed within 30 calendar days after discharge, although that timing detail is not part of the document‑list requirement.)",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 6.143,
+    "expected_facts": [
+      "completed claim form",
+      "itemized hospital bill",
+      "original payment receipts",
+      "discharge summary",
+      "physician"
+    ],
+    "matched_facts": [
+      "completed claim form",
+      "original payment receipts",
+      "discharge summary",
+      "physician"
+    ],
+    "fact_coverage": 0.8,
+    "status": "success"
+  },
+  {
+    "id": "Q27",
+    "question": "Which documents should be submitted with a claim?",
+    "reference_answer": "Required documents include a completed claim form, itemized hospital bill, original payment receipts, discharge summary, physician notes, and relevant diagnostic reports.",
+    "generated_answer": "The policy specifies the following items must be included when you submit a reimbursement claim:\n\n- A **completed claim form**  \n- An **itemized hospital bill** (showing each charge)  \n- **Original payment receipts** proving you paid the amounts  \n- The **discharge summary** from the hospital  \n- **Physician’s notes** related to the treatment  \n- **Copies of any relevant diagnostic reports** (e.g., lab results, imaging)\n\nThese requirements are listed in **sample_policy.pdf, page 2** under the “5. Claim Submission” section.  \n\n*In plain language, the insurer wants a full paper trail that shows what care you received, how much it cost, and that you actually paid for it, so they can verify and process your reimbursement.*",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 4.027,
+    "expected_facts": [
+      "completed claim form",
+      "itemized hospital bill",
+      "original payment receipts",
+      "discharge summary",
+      "physician"
+    ],
+    "matched_facts": [
+      "completed claim form",
+      "itemized hospital bill",
+      "original payment receipts",
+      "discharge summary",
+      "physician"
+    ],
+    "fact_coverage": 1.0,
+    "status": "success"
+  },
+  {
+    "id": "Q28",
+    "question": "Is a discharge summary required?",
+    "reference_answer": "Required documents include a completed claim form, itemized hospital bill, original payment receipts, discharge summary, physician notes, and relevant diagnostic reports.",
+    "generated_answer": "Yes. For a reimbursement claim the policy states that the member must submit a **discharge summary** (along with a claim form, itemized bill, receipts, physician’s notes, and diagnostic reports). This requirement is found in **sample_policy.pdf, page 2** under the “Claim Submission” section.  \n\n*In simple terms, a discharge summary is the hospital’s written record of the care you received and the condition you were in when you left the facility. The insurer needs it to verify what treatment was provided before it can pay the claim.*",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 7.979,
+    "expected_facts": [
+      "completed claim form",
+      "itemized hospital bill",
+      "original payment receipts",
+      "discharge summary",
+      "physician"
+    ],
+    "matched_facts": [
+      "discharge summary",
+      "physician"
+    ],
+    "fact_coverage": 0.4,
+    "status": "success"
+  },
+  {
+    "id": "Q29",
+    "question": "Are original payment receipts needed?",
+    "reference_answer": "Required documents include a completed claim form, itemized hospital bill, original payment receipts, discharge summary, physician notes, and relevant diagnostic reports.",
+    "generated_answer": "Yes. For a reimbursement claim you must include **original payment receipts** along with the claim form, itemized hospital bill, discharge summary, physician’s notes, and diagnostic reports.\n\n*Source: sample_policy.pdf, page 2 (Claim Submission section).*",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 1.132,
+    "expected_facts": [
+      "completed claim form",
+      "itemized hospital bill",
+      "original payment receipts",
+      "discharge summary",
+      "physician"
+    ],
+    "matched_facts": [
+      "itemized hospital bill",
+      "original payment receipts",
+      "discharge summary",
+      "physician"
+    ],
+    "fact_coverage": 0.8,
+    "status": "success"
+  },
+  {
+    "id": "Q30",
+    "question": "Are diagnostic reports required for claims?",
+    "reference_answer": "Required documents include a completed claim form, itemized hospital bill, original payment receipts, discharge summary, physician notes, and relevant diagnostic reports.",
+    "generated_answer": "Yes. For reimbursement claims the policy states that members must submit “copies of relevant diagnostic reports” along with the other required documents. This requirement is found in **sample_policy.pdf, page 2** under the “Claim Submission” section.\n\n*In simple terms, a diagnostic report is the written result of tests such as lab work, X‑rays, MRIs, etc., that the doctor uses to diagnose your condition. The insurer wants a copy of these reports so it can verify that the treatment you’re being reimbursed for was medically necessary.*",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 7.945,
+    "expected_facts": [
+      "completed claim form",
+      "itemized hospital bill",
+      "original payment receipts",
+      "discharge summary",
+      "physician"
+    ],
+    "matched_facts": [],
+    "fact_coverage": 0.0,
+    "status": "success"
+  },
+  {
+    "id": "Q31",
+    "question": "What is the claim submission deadline?",
+    "reference_answer": "Claims should be submitted within 30 calendar days after discharge. Late submissions may be reviewed with a reasonable explanation, but approval is not guaranteed.",
+    "generated_answer": "The policy states that a claim must be submitted **within 30 calendar days after discharge**. (See *sample_policy.pdf*, page 2, “5. Claim Submission.”)\n\nIf a claim is submitted after that 30‑day window, the insurer may still review it if the member provides a reasonable explanation, but approval is not guaranteed.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 0.86,
+    "expected_facts": [
+      "30 calendar days",
+      "after discharge",
+      "reasonable explanation"
+    ],
+    "matched_facts": [
+      "after discharge",
+      "reasonable explanation"
+    ],
+    "fact_coverage": 0.667,
+    "status": "success"
+  },
+  {
+    "id": "Q32",
+    "question": "How many days after discharge can a claim be submitted?",
+    "reference_answer": "Claims should be submitted within 30 calendar days after discharge. Late submissions may be reviewed with a reasonable explanation, but approval is not guaranteed.",
+    "generated_answer": "The policy states that a reimbursement claim must be submitted **within 30 calendar days after discharge** (see *sample_policy.pdf*, page 2, “Claim Submission” section). After that period the claim is considered late and may only be reviewed if the member provides a reasonable explanation, but approval is not guaranteed.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 8.947,
+    "expected_facts": [
+      "30 calendar days",
+      "after discharge",
+      "reasonable explanation"
+    ],
+    "matched_facts": [
+      "after discharge",
+      "reasonable explanation"
+    ],
+    "fact_coverage": 0.667,
+    "status": "success"
+  },
+  {
+    "id": "Q33",
+    "question": "When should claim documents be submitted?",
+    "reference_answer": "Claims should be submitted within 30 calendar days after discharge. Late submissions may be reviewed with a reasonable explanation, but approval is not guaranteed.",
+    "generated_answer": "The policy states that claim documents must be submitted **within 30 calendar days after discharge**. If a claim is submitted later, the insurer may consider it only if the member gives a reasonable explanation, but approval is not guaranteed.\n\n**Source:** *sample_policy.pdf*, page 2, “5. Claim Submission”.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 9.14,
+    "expected_facts": [
+      "30 calendar days",
+      "after discharge",
+      "reasonable explanation"
+    ],
+    "matched_facts": [
+      "after discharge",
+      "reasonable explanation"
+    ],
+    "fact_coverage": 0.667,
+    "status": "success"
+  },
+  {
+    "id": "Q34",
+    "question": "Can late claims be reviewed?",
+    "reference_answer": "Claims should be submitted within 30 calendar days after discharge. Late submissions may be reviewed with a reasonable explanation, but approval is not guaranteed.",
+    "generated_answer": "Yes. According to **sample_policy.pdf**, page 2, the policy states that claims are normally required to be submitted within 30 calendar days after discharge. However, **late submissions may be reviewed** if the member provides a reasonable explanation, though approval is not guaranteed.  \n\n*Key points*  \n- **Late claim** – a claim filed after the 30‑day deadline.  \n- **Review** – the insurer will look at the claim, but it is discretionary; the member must give a valid reason, and the claim still might be denied.  \n\nThis information comes directly from the “Claim Submission” section of the policy.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 5.173,
+    "expected_facts": [
+      "30 calendar days",
+      "after discharge",
+      "reasonable explanation"
+    ],
+    "matched_facts": [
+      "after discharge",
+      "reasonable explanation"
+    ],
+    "fact_coverage": 0.667,
+    "status": "success"
+  },
+  {
+    "id": "Q35",
+    "question": "What happens if a claim is submitted late?",
+    "reference_answer": "Claims should be submitted within 30 calendar days after discharge. Late submissions may be reviewed with a reasonable explanation, but approval is not guaranteed.",
+    "generated_answer": "The policy states that reimbursement claims must be filed **within 30 calendar days after discharge**. If a claim is submitted after that deadline, it is considered a **late submission**.  \n\n- The insurer may **review** a late claim **only if the member provides a reasonable explanation** for the delay.  \n- Even with an explanation, **approval is not guaranteed**; the claim can still be denied.\n\n**Source:** *sample_policy.pdf*, page 2, “Claim Submission” section.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 3.062,
+    "expected_facts": [
+      "30 calendar days",
+      "after discharge",
+      "reasonable explanation"
+    ],
+    "matched_facts": [
+      "after discharge",
+      "reasonable explanation"
+    ],
+    "fact_coverage": 0.667,
+    "status": "success"
+  },
+  {
+    "id": "Q36",
+    "question": "Is pre-authorization required for planned inpatient admission?",
+    "reference_answer": "Planned inpatient admissions require authorization before admission. The hospital provides the treatment plan, estimated cost, diagnosis, and relevant medical records. Approval is limited to the specified services and period.",
+    "generated_answer": "Yes. The policy states that **planned inpatient admissions require pre‑authorization before admission**. The hospital must submit the treatment plan, estimated cost, diagnosis and relevant records to the plan administrator, and the approval will cover only the services and time period specified in that authorization.  \n\n*Source: sample_policy.pdf, page 2 (section 6 Pre‑authorization).*",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 4.96,
+    "expected_facts": [
+      "before admission",
+      "treatment plan",
+      "estimated cost",
+      "diagnosis",
+      "specified services"
+    ],
+    "matched_facts": [
+      "before admission",
+      "treatment plan",
+      "estimated cost",
+      "diagnosis"
+    ],
+    "fact_coverage": 0.8,
+    "status": "success"
+  },
+  {
+    "id": "Q37",
+    "question": "When must planned admission be authorized?",
+    "reference_answer": "Planned inpatient admissions require authorization before admission. The hospital provides the treatment plan, estimated cost, diagnosis, and relevant medical records. Approval is limited to the specified services and period.",
+    "generated_answer": "Planned (non‑emergency) inpatient admissions must receive **pre‑authorization ***before* the patient is admitted to the hospital. The treating hospital must submit the proposed treatment plan, estimated cost, diagnosis and relevant medical records to the plan administrator, and the authorization will only cover the services and time period specifically stated in that approval.  \n\n*Source: sample_policy.pdf, page 2, section 6 – Pre‑authorization.*",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 6.798,
+    "expected_facts": [
+      "before admission",
+      "treatment plan",
+      "estimated cost",
+      "diagnosis",
+      "specified services"
+    ],
+    "matched_facts": [
+      "treatment plan",
+      "estimated cost",
+      "diagnosis"
+    ],
+    "fact_coverage": 0.6,
+    "status": "success"
+  },
+  {
+    "id": "Q38",
+    "question": "What information is needed for pre-authorization?",
+    "reference_answer": "Planned inpatient admissions require authorization before admission. The hospital provides the treatment plan, estimated cost, diagnosis, and relevant medical records. Approval is limited to the specified services and period.",
+    "generated_answer": "The policy states that, for a planned inpatient admission, the treating hospital must submit the following items to obtain pre‑authorization:\n\n- **Proposed treatment plan** – a description of the care that will be provided.  \n- **Estimated cost** – the projected charges for the admission and related services.  \n- **Diagnosis** – the medical condition that requires the admission.  \n- **Relevant medical records** – any records that support the need for the treatment (e.g., test results, prior notes).\n\nThese items are sent to the plan administrator, and the authorization will only cover the services and time period specified in that approval.\n\n**Source:** *sample_policy.pdf*, Page 2, Section 6 “Pre‑authorization.”",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 7.111,
+    "expected_facts": [
+      "before admission",
+      "treatment plan",
+      "estimated cost",
+      "diagnosis",
+      "specified services"
+    ],
+    "matched_facts": [
+      "treatment plan",
+      "estimated cost",
+      "diagnosis"
+    ],
+    "fact_coverage": 0.6,
+    "status": "success"
+  },
+  {
+    "id": "Q39",
+    "question": "Who provides the treatment plan for authorization?",
+    "reference_answer": "Planned inpatient admissions require authorization before admission. The hospital provides the treatment plan, estimated cost, diagnosis, and relevant medical records. Approval is limited to the specified services and period.",
+    "generated_answer": "The policy states that **the treating hospital** is responsible for supplying the proposed treatment plan (along with estimated cost, diagnosis, and relevant medical records) to the plan administrator for pre‑authorization of a planned inpatient admission【sample_policy.pdf, page 2】.  \n\nIn other words, before a scheduled hospital stay, the hospital where the member will be treated must send the treatment plan to the insurer so that the services can be approved.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 0.97,
+    "expected_facts": [
+      "before admission",
+      "treatment plan",
+      "estimated cost",
+      "diagnosis",
+      "specified services"
+    ],
+    "matched_facts": [
+      "treatment plan",
+      "estimated cost",
+      "diagnosis"
+    ],
+    "fact_coverage": 0.6,
+    "status": "success"
+  },
+  {
+    "id": "Q40",
+    "question": "Does authorization cover every possible service?",
+    "reference_answer": "Planned inpatient admissions require authorization before admission. The hospital provides the treatment plan, estimated cost, diagnosis, and relevant medical records. Approval is limited to the specified services and period.",
+    "generated_answer": "No. The policy makes clear that a pre‑authorization is **limited to the services and the time period that are specifically stated in that authorization**. Any service that is not listed in the approved authorization is not covered under that authorization.  \n\n- **Source:** *sample_policy.pdf*, page 2 – “Approval is limited to the services and period stated in the authorization.”  \n\nTherefore, authorization does **not** automatically cover every possible service; only the services expressly included in the authorization (and any emergency exception approved in writing) are covered.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 12.459,
+    "expected_facts": [
+      "before admission",
+      "treatment plan",
+      "estimated cost",
+      "diagnosis",
+      "specified services"
+    ],
+    "matched_facts": [],
+    "fact_coverage": 0.0,
+    "status": "success"
+  },
+  {
+    "id": "Q41",
+    "question": "What is the waiting period?",
+    "reference_answer": "The waiting period is 30 days from coverage start. Illness-related inpatient treatment is not covered during this period except for an emergency approved in writing. No other waiting-period categories are defined.",
+    "generated_answer": "The policy states that **a general waiting period of 30 days applies from the coverage start date**. During this 30‑day period no benefit is payable for illness‑related services.  \n\n- **Source:** *sample_policy.pdf*, Page 2 (section “7. Waiting Period”).  \n\nIn simple terms, you must be enrolled for at least 30 days before the plan will start paying for illnesses. (Emergency exceptions are handled separately, but the standard waiting period is 30 days.)",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 4.032,
+    "expected_facts": [
+      "30 days",
+      "coverage start",
+      "emergency",
+      "approved in writing"
+    ],
+    "matched_facts": [
+      "coverage start",
+      "emergency"
+    ],
+    "fact_coverage": 0.5,
+    "status": "success"
+  },
+  {
+    "id": "Q42",
+    "question": "How long is the waiting period from coverage start?",
+    "reference_answer": "The waiting period is 30 days from coverage start. Illness-related inpatient treatment is not covered during this period except for an emergency approved in writing. No other waiting-period categories are defined.",
+    "generated_answer": "The policy states that **a general waiting period of 30 days applies from the coverage start date**【sample_policy.pdf, page 2】. This means that for the first 30 days after your coverage begins, you will not receive benefits for illness‑related claims.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 5.87,
+    "expected_facts": [
+      "30 days",
+      "coverage start",
+      "emergency",
+      "approved in writing"
+    ],
+    "matched_facts": [
+      "coverage start"
+    ],
+    "fact_coverage": 0.25,
+    "status": "success"
+  },
+  {
+    "id": "Q43",
+    "question": "Are illnesses covered during the waiting period?",
+    "reference_answer": "The waiting period is 30 days from coverage start. Illness-related inpatient treatment is not covered during this period except for an emergency approved in writing. No other waiting-period categories are defined.",
+    "generated_answer": "The policy states that a **general waiting period of 30 days** applies from the coverage start date. During this period **no benefit is payable for illness‑related inpatient treatment**, unless an **emergency exception is approved in writing by the plan administrator**.\n\n- **Document:** *sample_policy.pdf*  \n- **Page:** 2 (section 7 – Waiting Period)\n\nBecause the policy only mentions inpatient treatment, it does not provide information about coverage for other types of illness care (e.g., outpatient) during the waiting period. Therefore, based on the available text, illnesses are **not covered for inpatient admission** during the first 30 days, except when an emergency exception is granted.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 5.778,
+    "expected_facts": [
+      "30 days",
+      "coverage start",
+      "emergency",
+      "approved in writing"
+    ],
+    "matched_facts": [
+      "coverage start",
+      "emergency",
+      "approved in writing"
+    ],
+    "fact_coverage": 0.75,
+    "status": "success"
+  },
+  {
+    "id": "Q44",
+    "question": "Is there an emergency exception to the waiting period?",
+    "reference_answer": "The waiting period is 30 days from coverage start. Illness-related inpatient treatment is not covered during this period except for an emergency approved in writing. No other waiting-period categories are defined.",
+    "generated_answer": "Yes. The sample policy does provide for an emergency exception to the waiting‑period rules, but only if the plan administrator gives written approval.\n\n* **Waiting period** – A general 30‑day waiting period applies from the coverage start date, and “no benefit is payable for illness‑related” services during that time (sample_policy.pdf, p. 2).  \n* **Emergency exception** – The same page notes that “inpatient treatment during this period, except where the emergency exception is approved in writing by the plan administrator” is allowed. This indicates that an emergency can bypass the waiting period, but only with written approval.  \n\nAdditional notes:\n\n* Even when an emergency exception is granted, “emergency notification does not guarantee payment; eligibility and policy limits still apply” (sample_policy.pdf, p. 1).  \n* The member (or representative) must still notify the plan administrator within 48 hours of admission (sample_policy.pdf, p. 1).  \n\nSo, an emergency exception exists, but it is conditional on written approval from the plan administrator and does not automatically ensure payment.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 4.799,
+    "expected_facts": [
+      "30 days",
+      "coverage start",
+      "emergency",
+      "approved in writing"
+    ],
+    "matched_facts": [
+      "coverage start",
+      "emergency",
+      "approved in writing"
+    ],
+    "fact_coverage": 0.75,
+    "status": "success"
+  },
+  {
+    "id": "Q45",
+    "question": "Does the policy define other waiting period categories?",
+    "reference_answer": "The waiting period is 30 days from coverage start. Illness-related inpatient treatment is not covered during this period except for an emergency approved in writing. No other waiting-period categories are defined.",
+    "generated_answer": "The policy states that it **does not define any other waiting‑period categories**.\n\n- **Document:** *sample_policy.pdf* – **Page 2** – The text reads: “*This sample does not define any other waiting‑period categories.*”  \n- The same page also describes a **general waiting period of 30 days** that applies from the coverage start date (Section 7).\n\nSo, apart from the 30‑day general waiting period, the sample policy does not provide additional waiting‑period categories.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 7.047,
+    "expected_facts": [
+      "30 days",
+      "coverage start",
+      "emergency",
+      "approved in writing"
+    ],
+    "matched_facts": [
+      "coverage start"
+    ],
+    "fact_coverage": 0.25,
+    "status": "success"
+  },
+  {
+    "id": "Q46",
+    "question": "Does the policy cover outpatient treatment?",
+    "reference_answer": "These details are not specified in the illustrative sample policy.",
+    "generated_answer": "The provided policy documents do not contain enough information to answer this question.\n\n*The sample_policy.pdf (Page 2) notes that “this fictional document does not specify outpatient coverage… A question about these matters cannot be answered from this document alone.”*",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 7.616,
+    "expected_facts": [
+      "not specified"
+    ],
+    "matched_facts": [],
+    "fact_coverage": 0.0,
+    "status": "success"
+  },
+  {
+    "id": "Q47",
+    "question": "Are maternity benefits specified?",
+    "reference_answer": "These details are not specified in the illustrative sample policy.",
+    "generated_answer": "The sample policy does **not** include any description of maternity benefits.  \n\n- **Document:** *sample_policy.pdf*  \n- **Page:** 2 – Section “10. Questions Not Answered by This Sample” states that “This fictional document does not specify … maternity benefits …”.\n\nBecause the policy explicitly notes that maternity benefits are not specified, there is no information in the provided documents about coverage, limits, exclusions, or conditions for maternity care. If you need details on maternity coverage, you would need to refer to a different or more complete version of the policy.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 4.311,
+    "expected_facts": [
+      "not specified"
+    ],
+    "matched_facts": [
+      "not specified"
+    ],
+    "fact_coverage": 1.0,
+    "status": "success"
+  },
+  {
+    "id": "Q48",
+    "question": "Can I find the overseas treatment rules?",
+    "reference_answer": "These details are not specified in the illustrative sample policy.",
+    "generated_answer": "The provided policy documents do not contain enough information to answer this question. In the sample (sample_policy.pdf, page 2) it is explicitly noted that “this fictional document does not specify … overseas treatment,” so the rules for overseas treatment are not included in the excerpt you have.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 5.188,
+    "expected_facts": [
+      "not specified"
+    ],
+    "matched_facts": [],
+    "fact_coverage": 0.0,
+    "status": "success"
+  },
+  {
+    "id": "Q49",
+    "question": "Does the policy list network hospitals?",
+    "reference_answer": "These details are not specified in the illustrative sample policy.",
+    "generated_answer": "The excerpt you provided includes the sentence:\n\n> “deductible amount, a **network hospital list**, or an appeal process. A question about these matters cannot be answered from this document alone.”  \n> — *sample_policy.pdf*, page 2  \n\nThis indicates that the policy does reference a network‑hospital list, but the list itself is **not included** in the portion of the document you have shared. Therefore, based on the available context, we cannot confirm which hospitals are in the network.\n\n**Answer:** The provided policy documents do not contain enough information to answer this question.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 3.246,
+    "expected_facts": [
+      "not specified"
+    ],
+    "matched_facts": [],
+    "fact_coverage": 0.0,
+    "status": "success"
+  },
+  {
+    "id": "Q50",
+    "question": "What is the exact deductible amount?",
+    "reference_answer": "These details are not specified in the illustrative sample policy.",
+    "generated_answer": "The provided policy documents do not contain enough information to answer this question.",
+    "sources": [
+      {
+        "document": "sample_policy.pdf",
+        "page": 2
+      },
+      {
+        "document": "sample_policy.pdf",
+        "page": 1
+      }
+    ],
+    "retrieved_chunks": 5,
+    "latency_seconds": 4.691,
+    "expected_facts": [
+      "not specified"
+    ],
+    "matched_facts": [],
+    "fact_coverage": 0.0,
+    "status": "success"
+  }
+]
